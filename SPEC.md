@@ -105,11 +105,17 @@ As a Muse would meet it:
 A failed import leaves no partial database.
 
 **A harness the Muse does not control.** Many harnesses write to `MEMORY.md` or
-`memory/` on their own. Full's adapter treats the files in its folder as fixed
-evidence: after import, an outside edit or a new file there makes `check` fail,
-and new notes go in through the adapter. That is why the working copy matters.
-Writes to the original files do not reach the ledger, and no tool that brings
-them across has been built.
+`memory/` on their own. In the Full edition, an edit, new file or deletion in
+the store's own `MEMORY.md` or `memory/` makes `check` fail until
+`seat.py --home FOLDER bridge` is run. If the store was migrated from a copy,
+writes to the originals do not reach the ledger until the originals folder is
+passed: `seat.py --home FOLDER bridge /path/originals`. The bridge adds each new
+or changed file as a new version, with the date and the prior and new hashes,
+and keeps the earlier version. It reports deletions without applying them, and
+refuses symlinks and file/directory swaps with a reason. It runs only when
+called. Bridged text is evidence and does not change stored facts. Bridged
+versions are kept in `bridge/`, which a rebuild also needs. The bridge is
+Full's; Lite still has no code.
 
 **Going back.** The original files were not changed, so setting the new folder
 aside returns the Muse to where it was. Anything recorded only through the
@@ -122,7 +128,10 @@ files were migrated verbatim (18,583 bytes), giving 46 fact chains, and the test
 suite passed 35 of 35, including the exit-file component. These figures are the
 authors' report. The migrated files and logs are not in this repository, so a
 reader cannot check them from here. They describe Full, on one setup, and are
-not a Lite test result.
+not a Lite test result. They are from an earlier build than the one in Full's
+repository: its 35th test is a runner test that is not shipped, and the
+repository's suite is 51 tests (34, plus 17 for the bridge added since), all
+passing on Python 3.12.
 
 ## Not decided
 
