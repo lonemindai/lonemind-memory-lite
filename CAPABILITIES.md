@@ -13,3 +13,7 @@ no network or process-launching modules.
 with whatever authority its real source has and no more.
 
 No script installs itself, schedules anything or updates itself.
+
+These scripts are not the storage or migration code. That code is Full's, is not
+in this repository, and is not covered by the table above. It writes a database
+and other files, and Full's repository has its own statement of what it touches.

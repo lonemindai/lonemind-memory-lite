@@ -1,7 +1,10 @@
 # Adoption guide
 
-Lite is not built, so what can be adopted today is the Triggerline pattern, in
-whole or part. The stages are separate. Nothing here replaces an agent's or a
+Lite is not built, so what can be adopted from this repository today is the
+Triggerline pattern, in whole or part. Lite's storage and migration are decided
+and are described in [SPEC.md](SPEC.md), but the code for them is Full's.
+Running it is a separate decision under Full's own adoption guide, with its own
+yes from the human. The stages are separate. Nothing here replaces an agent's or a
 host's own security checks or its human's say.
 
 1. **Notice.** Someone learns this exists. Nothing is fetched or run.

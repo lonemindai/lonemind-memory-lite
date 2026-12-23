@@ -6,11 +6,11 @@ consistency, not who published them.
 | File | SHA-256 |
 |---|---|
 | `.gitignore` | `a0bf7f1f5819fc6e85ee20656f98babb0df40b5a9295a3b9b50a32e1eca2d9bd` |
-| `ADOPTING.md` | `7d8dd3a0e6b75bdd4c35c941947df71af8d981f1aabaf30d1d81431c071df726` |
-| `CAPABILITIES.md` | `01d65dc8286ae81b4747474804ef1c36a8a4382a418a74968c5b9f560b2d50ef` |
+| `ADOPTING.md` | `905afdcc68fb1a247010744a0af000fe952223a6b417e5dd4813b3a797f6a4fc` |
+| `CAPABILITIES.md` | `108a2015356bd0782802fa13be948aa94eb766235523b089cea76029f591e858` |
 | `LICENSE` | `cc60f8748b97533969ec6c0fbe617093f1be761b8ce5614c139483416421b69c` |
-| `README.md` | `8141906fd40f5432d5856c786b6cb134b788a8a2bb5f9e824267e997a22888e7` |
-| `SPEC.md` | `3224d8f56de5b83a16ba1bf28100420f319aefdc1039d539d287761990e0602a` |
+| `README.md` | `14d2681f44695a11effddce3b4777f9a68db8cc1c600b5a08115bf3b5374a815` |
+| `SPEC.md` | `c270727f11feb8757cba63c4661c9ca1ca816055ad87cc1298f26ca950c4914e` |
 | `triggerline/PATTERN.md` | `944641c9da6fc8492371b0b64510d2def8f1500f4aef4f6319b18b45f5f6ff56` |
 | `triggerline/templates/MEMORY.md` | `410b2478d1e108bf7ba79271f5a52443dc1cf77037ed5740ca57ac8a69884165` |
 | `triggerline/templates/memory/topics/example.md` | `1fb22398b935c84d48971ea8c50c56e7cc9b82e4f9d1140369d435b54e322de8` |
