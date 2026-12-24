@@ -9,8 +9,8 @@ consistency, not who published them.
 | `ADOPTING.md` | `905afdcc68fb1a247010744a0af000fe952223a6b417e5dd4813b3a797f6a4fc` |
 | `CAPABILITIES.md` | `108a2015356bd0782802fa13be948aa94eb766235523b089cea76029f591e858` |
 | `LICENSE` | `cc60f8748b97533969ec6c0fbe617093f1be761b8ce5614c139483416421b69c` |
-| `README.md` | `3560317d6145f8d1ea03ddf2d3c13f95f5cdd8a360536cae7db2faa8fb1fe563` |
-| `SPEC.md` | `59773803c0dbc21e50f96323b755b91b1c62c8f209b75f03503f533f2db0df0a` |
+| `README.md` | `4a7f40e7fb43a4a4ea1abe0e8b5f0945e9bd4384ad1bee0c81c5fca50524ff66` |
+| `SPEC.md` | `1b18de2b05d4519ea2dc2b39515e03af4693fb8d0b10f051310552f2e33706ee` |
 | `triggerline/PATTERN.md` | `944641c9da6fc8492371b0b64510d2def8f1500f4aef4f6319b18b45f5f6ff56` |
 | `triggerline/templates/MEMORY.md` | `410b2478d1e108bf7ba79271f5a52443dc1cf77037ed5740ca57ac8a69884165` |
 | `triggerline/templates/memory/topics/example.md` | `1fb22398b935c84d48971ea8c50c56e7cc9b82e4f9d1140369d435b54e322de8` |

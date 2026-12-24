@@ -129,8 +129,8 @@ suite passed 35 of 35, including the exit-file component. These figures are the
 authors' report. The migrated files and logs are not in this repository, so a
 reader cannot check them from here. They describe Full, on one setup, and are
 not a Lite test result. They are from an earlier build than the one in Full's
-repository: its 35th test is a runner test that is not shipped, and the
-repository's suite is 51 tests (34, plus 17 for the bridge added since), all
+repository: its 35 included a runner test that is not shipped, and the
+repository's suite is 52 tests (35, plus 17 for the bridge), all
 passing on Python 3.12.
 
 ## Not decided

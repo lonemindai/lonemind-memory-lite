@@ -28,11 +28,13 @@ original times, and any conflict is named before the change.
 These are the authors' report on one reference build. The evaluation set and
 logs are not here, so they cannot be checked from this repository.
 
-- **The word matcher supplied here is weak alone:** it cleared its own bar on
-  only 6 of 54 situations.
+- The test set had 54 situations: 46 that should each trigger one rule, and 8
+  that should trigger none.
+- **The word matcher supplied here is weak alone:** it fired above its own floor
+  on only 6 of the 54. The record does not say how those 6 split between the two
+  groups, or how many were right.
 - With a semantic search as a second stage, which is **not** among the three
-  scripts, the system retrieved 45 of 46 rules, with 0 false loads on the 8
-  situations that should trigger none.
+  scripts, the system retrieved 45 of the 46 rules, with 0 false loads on the 8.
 - One measurement, one agent, one operator, with the index in context.
 
 So the pattern relies on the agent reading its index, and on whatever semantic
@@ -93,8 +95,10 @@ Things to know before using them:
 
 ### Adopt now, or wait?
 
-**Reasonable to adopt now** for a Muse with standing rules that get missed, on a
-platform with its own semantic memory search, and a human who agrees. The first
+**May be worth trying on a copy** for a Muse with standing rules that get missed,
+on a platform with its own semantic memory search, and a human who agrees. The
+evidence here is one build's own report, which cannot be checked from this
+repository. The first
 build is the larger effort: each standing rule written into a topic section in
 the user's words, one index line each, and a clean linter run. After that, a
 section and a line per new rule in the same turn, and the pattern's daily audit, one session a
